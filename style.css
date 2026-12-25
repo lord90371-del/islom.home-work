@@ -8,6 +8,8 @@
     text-align: center;
     align-items: center;
     padding: 12px 19px;
+    max-width: 1480px;
+    margin: auto;
 }
 .i1{
     padding-left: 90px;
@@ -43,5 +45,139 @@
 .d5{
     justify-content: end;
     padding-left: 60px;
+}
+
+.sec2 {
+    background-color: #1B3764;
+    min-height: 100vh;
+    padding: 60px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    gap: 50px;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.sec2 .d7 {
+    width: 52%;
+    min-width: 0;
+    flex-shrink: 0;
+    color: #FFFFFF;
+}
+
+.sec2 .d8 {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.sec2 .d9 {
+    width: 34px;
+    height: 3px;
+    flex-shrink: 0;
+    display: block;
+}
+
+.sec2 .d10 {
+    font-size: 20px;
+    color: #FFFFFF;
+    white-space: nowrap;
+}
+
+.sec2 .d11 {
+    font-size: 56px;
+    line-height: 1.18;
+    margin-bottom: 24px;
+    font-weight: normal;
+}
+
+.sec2 .d12 {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    color: #B4C7E7;
+    margin-bottom: 38px;
+    max-width: 520px;
+}
+
+.sec2 .d13 {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 48px;
+    width: 100%;
+}
+
+.sec2 .btn1 {
+    background-color: #FFCA42;
+    color: #1B3764;
+    border: none;
+    padding: 18px 42px;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: normal;
+    white-space: nowrap;
+    flex-shrink: 0;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+.sec2 .d14 {
+    font-size: 17px;
+    color: #FFFFFF;
+    border-bottom: 1px solid #FFFFFF;
+    padding-bottom: 6px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.sec2 .d15 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.sec2 .d16 {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.sec2 .d17 {
+    width: 16px;
+    height: 16px;
+    margin-top: 6px;
+    flex-shrink: 0;
+    display: block;
+}
+
+.sec2 .d19 {
+    font-size: 22px;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+.sec2 .d20 {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #B4C7E7;
+    white-space: nowrap;
+}
+
+.sec2 .d21 {
+    width: 44%;
+    display: flex;
+    justify-content: flex-end;
+    flex-shrink: 0;
+}
+
+.sec2 .d22 {
+    width: 460px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
 }
 
