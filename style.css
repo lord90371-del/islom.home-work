@@ -693,3 +693,127 @@
     padding-bottom: 2px;
     cursor: pointer;
 }
+.sec9 {
+    background-color: #FFFFFF;
+    padding: 100px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    box-sizing: border-box;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.sec9 .d91 {
+    width: 34%;
+    max-width: 380px;
+    flex-shrink: 0;
+}
+.sec9 .d92 {
+    font-size: 42px;
+    line-height: 1.2;
+    color: #1B3764;
+    margin-bottom: 18px;
+}
+.sec9 .d93 {
+    width: 48px;
+    height: 3px;
+    background-color: #FFCA42;
+    margin-bottom: 28px;
+}
+.sec9 .d94 {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    color: #969AA0;
+    margin-bottom: 26px;
+}
+.sec9 .d95 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.sec9 .d96 {
+    width: 112px;
+    height: auto;
+    display: block;
+}
+.sec9 .d97 {
+    font-size: 20px;
+    color: #1B3764;
+}
+.sec9 .d98 {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #1B3764;
+}
+.sec9 .d99 {
+    width: 64%;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.sec9 .d100 {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.sec9 .d109 {
+    width: 50%;
+    display: flex;
+    align-items: center;
+}
+.sec9 .d101 {
+    background-color: #1B3764;
+    padding: 32px 30px;
+    box-sizing: border-box;
+    width: 100%;
+}
+.sec9 .d102 {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 22px;
+}
+.sec9 .d103 {
+    width: 74px;
+    height: 74px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    flex-shrink: 0;
+}
+.sec9 .d110 {
+    width: 74px;
+    height: 74px;
+    box-sizing: border-box;
+    object-fit: cover;
+    display: block;
+    flex-shrink: 0;
+}
+.sec9 .d104 {
+    min-width: 0;
+}
+.sec9 .d105 {
+    font-size: 22px;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+.sec9 .d106 {
+    width: 76px;
+    height: auto;
+    display: block;
+}
+.sec9 .d107 {
+    font-size: 20px;
+    color: #FFFFFF;
+    margin-bottom: 14px;
+}
+.sec9 .d108 {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    color: #B4C7E7;
+}
